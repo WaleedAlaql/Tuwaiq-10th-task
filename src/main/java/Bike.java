@@ -8,6 +8,22 @@ public class Bike implements Vehicle {
         this.rentalHours = rentalHours;
     }
 
+    public String getBrand() {
+        return brand;
+    }
+
+    public void setBrand(String brand) {
+        this.brand = brand;
+    }
+
+    public int getRentalHours() {
+        return rentalHours;
+    }
+
+    public void setRentalHours(int rentalHours) {
+        this.rentalHours = rentalHours;
+    }
+
     @Override
     public double calculateRentalCost() {
         return rentalHours * 10.0;

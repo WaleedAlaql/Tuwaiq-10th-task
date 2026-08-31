@@ -8,6 +8,22 @@ public class Truck implements Vehicle {
         this.rentalWeeks = rentalWeeks;
     }
 
+    public String getTruckType() {
+        return truckType;
+    }
+
+    public void setTruckType(String truckType) {
+        this.truckType = truckType;
+    }
+
+    public int getRentalWeeks() {
+        return rentalWeeks;
+    }
+
+    public void setRentalWeeks(int rentalWeeks) {
+        this.rentalWeeks = rentalWeeks;
+    }
+
     @Override
     public double calculateRentalCost() {
         return rentalWeeks * 500.0;

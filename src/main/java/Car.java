@@ -8,6 +8,22 @@ public class Car implements Vehicle {
         this.rentalDays = rentalDays;
     }
 
+    public String getModel() {
+        return model;
+    }
+
+    public void setModel(String model) {
+        this.model = model;
+    }
+
+    public int getRentalDays() {
+        return rentalDays;
+    }
+
+    public void setRentalDays(int rentalDays) {
+        this.rentalDays = rentalDays;
+    }
+
     @Override
     public double calculateRentalCost() {
         return rentalDays * 50.0;
